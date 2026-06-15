@@ -1,0 +1,11 @@
+version: '3.8'
+services:
+  tlock-web:
+    build: .
+    container_name: tlock-web
+    ports:
+      - "49381:49381"
+    environment:
+      - PORT=49381
+      - MAX_FILE_SIZE=100MB
+    restart: unless-stopped
